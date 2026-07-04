@@ -1,0 +1,6 @@
+{
+  "name": "Krishna Electronics",
+  "description": "Premium electronics and home appliances wholesaler and authorized dealer in Mirzapur, Uttar Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
